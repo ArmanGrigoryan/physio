@@ -1,0 +1,272 @@
+{
+  "skip": "Skip to content",
+  "nav": {
+    "language": "Language",
+    "admin": "Staff login",
+    "treatments": "Treatments",
+    "team": "Therapists",
+    "book": "Book a course",
+    "contact": "Contact"
+  },
+  "footer": {
+    "privacy": "Privacy notice (placeholder)",
+    "demo": "Beweeg Physio is a portfolio demo. The practice, prices and people are fictional."
+  },
+  "errors": {
+    "notFound": "Page not found",
+    "home": "Back to home"
+  },
+  "login": {
+    "title": "Staff login",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign in",
+    "invalid": "Wrong email or password.",
+    "demoHint": "Demo accounts: owner@physio.demo or staff@physio.demo, password demo1234"
+  },
+  "contact": {
+    "title": "Contact us",
+    "name": "Your name",
+    "email": "Email",
+    "topic": "Topic",
+    "body": "Your message",
+    "bodyHint": "At least 10 characters.",
+    "hp": "Leave this field empty",
+    "submit": "Send message",
+    "submitting": "Sending…",
+    "privacy": "We keep your name, email and message only to answer you.",
+    "thanksTitle": "Thank you!",
+    "thanks": "Your message is in. We reply within two working days.",
+    "lead": "Questions about a treatment, your prescription or a course? Write to us and we answer within a day."
+  },
+  "conterr": {
+    "INVALID": "Please check the form: a name, a valid email, a topic and a message of at least 10 characters.",
+    "SPAM": "Your message looks like spam and was not sent.",
+    "TOO_MANY": "Too many messages from this email today.",
+    "generic": "Something went wrong. Please try again."
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Dashboard",
+      "messages": "Messages",
+      "activity": "Activity",
+      "signOut": "Sign out",
+      "appts": "Sessions",
+      "rx": "Prescriptions",
+      "team": "Therapists",
+      "treatments": "Treatments"
+    },
+    "forbidden": "You do not have access to this page.",
+    "done": "Saved.",
+    "save": "Save",
+    "create": "Create",
+    "delete": "Delete",
+    "edit": "Edit",
+    "open": "Open",
+    "empty": "Nothing here yet.",
+    "ms": {
+      "title": "Messages",
+      "markHandled": "Mark handled",
+      "reopen": "Reopen"
+    },
+    "activity": {
+      "title": "Activity history"
+    },
+    "errors": {
+      "INVALID": "Please check the input.",
+      "NOT_FOUND": "That item does not exist.",
+      "DUPLICATE": "That already exists.",
+      "SPAM": "Rejected as spam.",
+      "TOO_MANY": "Too many requests.",
+      "BAD_STATE": "That is not possible in the current state.",
+      "FORBIDDEN": "You are not allowed to do that.",
+      "TOO_EARLY": "A session can only be marked completed or no-show after it has started.",
+      "HAS_BOOKINGS": "That would clash with confirmed sessions. Move or cancel them first."
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "today": "Patients today",
+      "upcoming": "Upcoming sessions",
+      "pending": "Prescriptions to check",
+      "month": "Takings this month"
+    },
+    "ap": {
+      "title": "Sessions",
+      "day": "Day",
+      "show": "Show",
+      "none": "No sessions that day.",
+      "complete": "Completed",
+      "noShow": "No-show",
+      "cancel": "Cancel",
+      "with": "with {therapist} · session {i}"
+    },
+    "rx": {
+      "title": "Prescriptions",
+      "lead": "New prescriptions wait for a check at the first visit. Rejecting one cancels its future sessions and gives the quota back.",
+      "code": "Reference",
+      "patient": "Patient",
+      "sessions": "Sessions used",
+      "valid": "Valid until",
+      "status": "Status",
+      "verify": "Verify",
+      "reject": "Reject",
+      "none": "No prescriptions yet.",
+      "cancelled": "Future sessions cancelled: {n}.",
+      "PENDING": "To check",
+      "VERIFIED": "Verified",
+      "REJECTED": "Rejected"
+    },
+    "tm": {
+      "title": "Therapists",
+      "add": "Add a therapist",
+      "name": "Name",
+      "skills": "Treatments this therapist does",
+      "saveSkills": "Save treatments",
+      "hide": "Hide",
+      "show": "Show",
+      "hours": "Working days",
+      "hint": "Use 24-hour times like 09:00. Leave the start empty for a day off. The break is optional.",
+      "start": "From",
+      "end": "To",
+      "breakFrom": "Break from",
+      "breakTo": "Break to",
+      "timeOff": "Time off",
+      "from": "From (date and time)",
+      "to": "To (date and time)",
+      "reason": "Reason (optional)",
+      "addOff": "Add time off",
+      "remove": "Remove"
+    },
+    "tt": {
+      "title": "Treatments",
+      "nameEn": "Name (English)",
+      "nameNl": "Name (Dutch)",
+      "nameFr": "Name (French)",
+      "minutes": "Minutes (steps of 15)",
+      "price": "Price per session in euro",
+      "new": "Add a treatment",
+      "hide": "Hide",
+      "show": "Show"
+    }
+  },
+  "meta": {
+    "homeTitle": "Beweeg Physio in Ghent – book your whole course online",
+    "homeDesc": "Demo physiotherapy practice: book a course of weekly sessions with the same therapist at the same time, counted against your doctor's prescription.",
+    "treatmentsTitle": "Treatments and prices – Beweeg Physio",
+    "treatmentsDesc": "Manual therapy, sports rehab, dry needling and pelvic floor therapy with duration and price.",
+    "teamTitle": "Our therapists – Beweeg Physio",
+    "teamDesc": "Which therapist does which treatment, and when they work.",
+    "bookTitle": "Book a course – Beweeg Physio",
+    "bookDesc": "Choose a treatment, a first day and the number of weekly sessions; pick a time that is free every week."
+  },
+  "demoBanner": "Demo website – fictional practice. Bookings are free in this demo and no email is sent.",
+  "privacy": {
+    "title": "Privacy notice (placeholder)",
+    "p1": "This is a demo website. Replace this text with your real privacy notice before going live.",
+    "p2": "A booking stores your name, email, optional phone number and your prescription reference, number of sessions and validity date so we can book and count your sessions.",
+    "p3": "No medical details are stored in this demo. The practice checks your prescription at your first visit."
+  },
+  "home": {
+    "kicker": "Ghent · physiotherapy",
+    "title": "Book the whole course in one go.",
+    "lead": "Same therapist, same time, every week. We check every week before booking and take the sessions from your doctor's prescription, so nothing is half booked.",
+    "cta": "Book a course",
+    "treatmentsTitle": "Our treatments",
+    "courseTitle": "How a course works",
+    "course": "Choose one to six weekly sessions. A time is only offered when the same therapist is free at that time in every week. If one week fails, nothing is booked.",
+    "rulesTitle": "Your prescription",
+    "rules": "Enter the reference, the number of sessions and the validity date from your prescription. Sessions beyond that number, or after the date, cannot be booked. Cancelling early gives a session back."
+  },
+  "tr": {
+    "title": "Treatments and prices",
+    "lead": "Prices are per session.",
+    "duration": "Takes about",
+    "price": "Price",
+    "book": "Book a course"
+  },
+  "tm": {
+    "title": "Our therapists",
+    "lead": "Each therapist does certain treatments. A course is always with one therapist.",
+    "treats": "Does",
+    "hours": "Working days"
+  },
+  "fmt": {
+    "min": "{n} min",
+    "h": "{h} h {m} min",
+    "hOnly": "{h} h"
+  },
+  "bk": {
+    "title": "Book a course",
+    "lead": "Book at least two hours ahead, up to 90 days ahead. Cancel free up to 24 hours before each session.",
+    "treatment": "Treatment",
+    "day": "First day",
+    "sessions": "Weekly sessions (1 to 6)",
+    "show": "Show times that work every week",
+    "summary": "{n} × {time} · {price} each · {total} in total",
+    "times": "Free times on {day} and the same time in the following weeks",
+    "noSlots": "No time is free every week for this course. Try fewer sessions or another first day.",
+    "pickOne": "Pick a treatment and one to six sessions.",
+    "rxTitle": "Your doctor's prescription",
+    "rxCode": "Prescription reference",
+    "rxSessions": "Sessions on the prescription",
+    "rxValid": "Valid until",
+    "details": "About you",
+    "name": "Your name",
+    "email": "Email (for your private link)",
+    "phone": "Phone (optional)",
+    "hp": "Leave this field empty",
+    "submit": "Book the course",
+    "submitting": "Booking…"
+  },
+  "bkerr": {
+    "INVALID": "Please check the prescription details, your name, email and phone.",
+    "SPAM": "This looks like spam, so it was not sent.",
+    "SLOT_TAKEN": "Sorry, one of those times was just taken. Nothing was booked; pick another time.",
+    "CLOSED": "The practice is closed on one of those days (a public holiday). Pick another first day.",
+    "OUT_OF_WINDOW": "The whole course must fall within the next 90 days.",
+    "TOO_MANY": "You would have more than twelve upcoming sessions.",
+    "NOT_FOUND": "That treatment is not available.",
+    "RX_FULL": "Your prescription does not have enough sessions left for this course.",
+    "RX_EXPIRED": "Your prescription expires before the last session of this course.",
+    "RX_MISMATCH": "We already have this prescription reference with different details. Please check the number of sessions and the date.",
+    "RX_REJECTED": "This prescription was not accepted by the practice. Please call us.",
+    "generic": "Something went wrong. Please try again."
+  },
+  "bm": {
+    "title": "Your session",
+    "newNote": "Booked! Keep this page: the link is private and it is how you cancel.",
+    "status": {
+      "CONFIRMED": "Confirmed",
+      "COMPLETED": "Completed",
+      "CANCELLED": "Cancelled",
+      "NO_SHOW": "No-show"
+    },
+    "when": "When",
+    "treatment": "Treatment",
+    "therapist": "Therapist",
+    "duration": "Takes about",
+    "price": "Price",
+    "course": "Your course",
+    "rx": "Prescription",
+    "rxLeft": "{used} of {total} sessions used",
+    "cancel": "Cancel this session",
+    "cancelCourse": "Cancel the whole course (sessions at least 24 hours away)",
+    "cancelled": "Session cancelled.",
+    "cancelledCourse": "Sessions cancelled: {n}.",
+    "late": "Online cancelling closes 24 hours before. Please call the practice.",
+    "err": {
+      "LATE": "Too late to cancel online. Please call the practice.",
+      "BAD_STATE": "This session can no longer be cancelled.",
+      "NOT_FOUND": "This link is not valid."
+    }
+  },
+  "day": {
+    "1": "Monday",
+    "2": "Tuesday",
+    "3": "Wednesday",
+    "4": "Thursday",
+    "5": "Friday",
+    "6": "Saturday",
+    "7": "Sunday"
+  }
+}

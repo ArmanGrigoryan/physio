@@ -1,0 +1,272 @@
+{
+  "skip": "Naar de inhoud",
+  "nav": {
+    "language": "Taal",
+    "admin": "Personeel",
+    "treatments": "Behandelingen",
+    "team": "Kinesitherapeuten",
+    "book": "Een reeks boeken",
+    "contact": "Contact"
+  },
+  "footer": {
+    "privacy": "Privacyverklaring (plaatshouder)",
+    "demo": "Beweeg Kinesitherapie is een portfolio-demo. De praktijk, prijzen en personen zijn fictief."
+  },
+  "errors": {
+    "notFound": "Pagina niet gevonden",
+    "home": "Terug naar home"
+  },
+  "login": {
+    "title": "Personeel inloggen",
+    "email": "E-mail",
+    "password": "Wachtwoord",
+    "submit": "Aanmelden",
+    "invalid": "Verkeerd e-mailadres of wachtwoord.",
+    "demoHint": "Demo-accounts: owner@physio.demo of staff@physio.demo, wachtwoord demo1234"
+  },
+  "contact": {
+    "title": "Neem contact op",
+    "name": "Je naam",
+    "email": "E-mail",
+    "topic": "Onderwerp",
+    "body": "Je bericht",
+    "bodyHint": "Minstens 10 tekens.",
+    "hp": "Laat dit veld leeg",
+    "submit": "Bericht versturen",
+    "submitting": "Bezig met verzenden…",
+    "privacy": "We bewaren je naam, e-mail en bericht enkel om je te antwoorden.",
+    "thanksTitle": "Bedankt!",
+    "thanks": "Je bericht is binnen. We antwoorden binnen twee werkdagen.",
+    "lead": "Vragen over een behandeling, je voorschrift of een reeks? Schrijf ons en we antwoorden binnen een dag."
+  },
+  "conterr": {
+    "INVALID": "Controleer het formulier: een naam, een geldig e-mailadres, een onderwerp en een bericht van minstens 10 tekens.",
+    "SPAM": "Je bericht lijkt spam en werd niet verstuurd.",
+    "TOO_MANY": "Te veel berichten van dit e-mailadres vandaag.",
+    "generic": "Er ging iets mis. Probeer het opnieuw."
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Overzicht",
+      "messages": "Berichten",
+      "activity": "Activiteit",
+      "signOut": "Afmelden",
+      "appts": "Zittingen",
+      "rx": "Voorschriften",
+      "team": "Kinesitherapeuten",
+      "treatments": "Behandelingen"
+    },
+    "forbidden": "Je hebt geen toegang tot deze pagina.",
+    "done": "Opgeslagen.",
+    "save": "Opslaan",
+    "create": "Maken",
+    "delete": "Verwijderen",
+    "edit": "Bewerken",
+    "open": "Openen",
+    "empty": "Hier staat nog niets.",
+    "ms": {
+      "title": "Berichten",
+      "markHandled": "Markeer afgehandeld",
+      "reopen": "Heropenen"
+    },
+    "activity": {
+      "title": "Activiteitengeschiedenis"
+    },
+    "errors": {
+      "INVALID": "Controleer de invoer.",
+      "NOT_FOUND": "Dat item bestaat niet.",
+      "DUPLICATE": "Dat bestaat al.",
+      "SPAM": "Afgewezen als spam.",
+      "TOO_MANY": "Te veel aanvragen.",
+      "BAD_STATE": "Dat is niet mogelijk in de huidige toestand.",
+      "FORBIDDEN": "Dat mag je niet doen.",
+      "TOO_EARLY": "Een zitting kan pas afgewerkt of niet-verschenen zijn nadat ze begonnen is.",
+      "HAS_BOOKINGS": "Dat botst met bevestigde zittingen. Verplaats of annuleer die eerst."
+    },
+    "dashboard": {
+      "title": "Overzicht",
+      "today": "Patiënten vandaag",
+      "upcoming": "Komende zittingen",
+      "pending": "Voorschriften na te kijken",
+      "month": "Opbrengst deze maand"
+    },
+    "ap": {
+      "title": "Zittingen",
+      "day": "Dag",
+      "show": "Toon",
+      "none": "Geen zittingen die dag.",
+      "complete": "Afgewerkt",
+      "noShow": "Niet verschenen",
+      "cancel": "Annuleren",
+      "with": "bij {therapist} · zitting {i}"
+    },
+    "rx": {
+      "title": "Voorschriften",
+      "lead": "Nieuwe voorschriften wachten op controle bij het eerste bezoek. Een voorschrift afkeuren annuleert de toekomstige zittingen en geeft het quotum terug.",
+      "code": "Referentie",
+      "patient": "Patiënt",
+      "sessions": "Gebruikte zittingen",
+      "valid": "Geldig tot",
+      "status": "Status",
+      "verify": "Goedkeuren",
+      "reject": "Afkeuren",
+      "none": "Nog geen voorschriften.",
+      "cancelled": "Geannuleerde toekomstige zittingen: {n}.",
+      "PENDING": "Na te kijken",
+      "VERIFIED": "Goedgekeurd",
+      "REJECTED": "Afgekeurd"
+    },
+    "tm": {
+      "title": "Kinesitherapeuten",
+      "add": "Kinesitherapeut toevoegen",
+      "name": "Naam",
+      "skills": "Behandelingen die deze kinesitherapeut doet",
+      "saveSkills": "Behandelingen opslaan",
+      "hide": "Verbergen",
+      "show": "Tonen",
+      "hours": "Werkdagen",
+      "hint": "Gebruik 24-uurstijden zoals 09:00. Laat het begin leeg voor een vrije dag. De pauze is optioneel.",
+      "start": "Van",
+      "end": "Tot",
+      "breakFrom": "Pauze van",
+      "breakTo": "Pauze tot",
+      "timeOff": "Verlof",
+      "from": "Van (datum en uur)",
+      "to": "Tot (datum en uur)",
+      "reason": "Reden (optioneel)",
+      "addOff": "Verlof toevoegen",
+      "remove": "Verwijderen"
+    },
+    "tt": {
+      "title": "Behandelingen",
+      "nameEn": "Naam (Engels)",
+      "nameNl": "Naam (Nederlands)",
+      "nameFr": "Naam (Frans)",
+      "minutes": "Minuten (stappen van 15)",
+      "price": "Prijs per zitting in euro",
+      "new": "Behandeling toevoegen",
+      "hide": "Verbergen",
+      "show": "Tonen"
+    }
+  },
+  "meta": {
+    "homeTitle": "Beweeg Kinesitherapie in Gent – boek je hele reeks online",
+    "homeDesc": "Demo-kinepraktijk: boek een reeks wekelijkse zittingen bij dezelfde kinesitherapeut op hetzelfde uur, afgetrokken van je voorschrift.",
+    "treatmentsTitle": "Behandelingen en prijzen – Beweeg Kinesitherapie",
+    "treatmentsDesc": "Manuele therapie, sportrevalidatie, dry needling en bekkenbodemtherapie met duur en prijs.",
+    "teamTitle": "Onze kinesitherapeuten – Beweeg Kinesitherapie",
+    "teamDesc": "Welke kinesitherapeut welke behandeling doet en wanneer ze werken.",
+    "bookTitle": "Een reeks boeken – Beweeg Kinesitherapie",
+    "bookDesc": "Kies een behandeling, een eerste dag en het aantal wekelijkse zittingen; kies een uur dat elke week vrij is."
+  },
+  "demoBanner": "Demowebsite – fictieve praktijk. Boeken is gratis in deze demo en er wordt geen e-mail verstuurd.",
+  "privacy": {
+    "title": "Privacyverklaring (plaatshouder)",
+    "p1": "Dit is een demowebsite. Vervang deze tekst door je echte privacyverklaring voor je live gaat.",
+    "p2": "Een boeking bewaart je naam, e-mail, optioneel telefoonnummer en de referentie, het aantal zittingen en de geldigheidsdatum van je voorschrift zodat wij je zittingen kunnen boeken en tellen.",
+    "p3": "In deze demo worden geen medische gegevens bewaard. De praktijk controleert je voorschrift bij je eerste bezoek."
+  },
+  "home": {
+    "kicker": "Gent · kinesitherapie",
+    "title": "Boek de hele reeks in één keer.",
+    "lead": "Dezelfde kinesitherapeut, hetzelfde uur, elke week. We controleren elke week vóór het boeken en trekken de zittingen af van je voorschrift, dus niets is half geboekt.",
+    "cta": "Boek een reeks",
+    "treatmentsTitle": "Onze behandelingen",
+    "courseTitle": "Hoe een reeks werkt",
+    "course": "Kies één tot zes wekelijkse zittingen. Een uur wordt enkel aangeboden als dezelfde kinesitherapeut op dat uur elke week vrij is. Faalt één week, dan wordt niets geboekt.",
+    "rulesTitle": "Je voorschrift",
+    "rules": "Geef de referentie, het aantal zittingen en de geldigheidsdatum van je voorschrift in. Zittingen boven dat aantal of na die datum kunnen niet geboekt worden. Tijdig annuleren geeft een zitting terug."
+  },
+  "tr": {
+    "title": "Behandelingen en prijzen",
+    "lead": "Prijzen zijn per zitting.",
+    "duration": "Duurt ongeveer",
+    "price": "Prijs",
+    "book": "Een reeks boeken"
+  },
+  "tm": {
+    "title": "Onze kinesitherapeuten",
+    "lead": "Elke kinesitherapeut doet bepaalde behandelingen. Een reeks is altijd bij één kinesitherapeut.",
+    "treats": "Doet",
+    "hours": "Werkdagen"
+  },
+  "fmt": {
+    "min": "{n} min",
+    "h": "{h} u {m} min",
+    "hOnly": "{h} u"
+  },
+  "bk": {
+    "title": "Een reeks boeken",
+    "lead": "Boek minstens twee uur vooraf, tot 90 dagen vooruit. Gratis annuleren tot 24 uur vóór elke zitting.",
+    "treatment": "Behandeling",
+    "day": "Eerste dag",
+    "sessions": "Wekelijkse zittingen (1 tot 6)",
+    "show": "Toon uren die elke week werken",
+    "summary": "{n} × {time} · {price} per zitting · {total} in totaal",
+    "times": "Vrije uren op {day} en hetzelfde uur de volgende weken",
+    "noSlots": "Geen uur is elke week vrij voor deze reeks. Probeer minder zittingen of een andere eerste dag.",
+    "pickOne": "Kies een behandeling en één tot zes zittingen.",
+    "rxTitle": "Het voorschrift van je arts",
+    "rxCode": "Referentie van het voorschrift",
+    "rxSessions": "Zittingen op het voorschrift",
+    "rxValid": "Geldig tot",
+    "details": "Over jou",
+    "name": "Jouw naam",
+    "email": "E-mail (voor je privélink)",
+    "phone": "Telefoon (optioneel)",
+    "hp": "Laat dit veld leeg",
+    "submit": "Reeks boeken",
+    "submitting": "Boeken…"
+  },
+  "bkerr": {
+    "INVALID": "Controleer de gegevens van het voorschrift, je naam, e-mail en telefoon.",
+    "SPAM": "Dit lijkt spam, dus het werd niet verstuurd.",
+    "SLOT_TAKEN": "Sorry, een van die uren is net bezet. Er werd niets geboekt; kies een ander uur.",
+    "CLOSED": "De praktijk is gesloten op een van die dagen (feestdag). Kies een andere eerste dag.",
+    "OUT_OF_WINDOW": "De hele reeks moet binnen de komende 90 dagen vallen.",
+    "TOO_MANY": "Je zou meer dan twaalf komende zittingen hebben.",
+    "NOT_FOUND": "Die behandeling is niet beschikbaar.",
+    "RX_FULL": "Je voorschrift heeft niet genoeg zittingen over voor deze reeks.",
+    "RX_EXPIRED": "Je voorschrift verloopt vóór de laatste zitting van deze reeks.",
+    "RX_MISMATCH": "We hebben deze referentie al met andere gegevens. Controleer het aantal zittingen en de datum.",
+    "RX_REJECTED": "Dit voorschrift werd niet aanvaard door de praktijk. Bel ons.",
+    "generic": "Er ging iets mis. Probeer opnieuw."
+  },
+  "bm": {
+    "title": "Je zitting",
+    "newNote": "Geboekt! Bewaar deze pagina: de link is privé en zo annuleer je.",
+    "status": {
+      "CONFIRMED": "Bevestigd",
+      "COMPLETED": "Afgewerkt",
+      "CANCELLED": "Geannuleerd",
+      "NO_SHOW": "Niet verschenen"
+    },
+    "when": "Wanneer",
+    "treatment": "Behandeling",
+    "therapist": "Kinesitherapeut",
+    "duration": "Duurt ongeveer",
+    "price": "Prijs",
+    "course": "Je reeks",
+    "rx": "Voorschrift",
+    "rxLeft": "{used} van {total} zittingen gebruikt",
+    "cancel": "Deze zitting annuleren",
+    "cancelCourse": "De hele reeks annuleren (zittingen minstens 24 uur ver)",
+    "cancelled": "Zitting geannuleerd.",
+    "cancelledCourse": "Geannuleerde zittingen: {n}.",
+    "late": "Online annuleren sluit 24 uur vooraf. Bel de praktijk.",
+    "err": {
+      "LATE": "Te laat om online te annuleren. Bel de praktijk.",
+      "BAD_STATE": "Deze zitting kan niet meer geannuleerd worden.",
+      "NOT_FOUND": "Deze link is niet geldig."
+    }
+  },
+  "day": {
+    "1": "Maandag",
+    "2": "Dinsdag",
+    "3": "Woensdag",
+    "4": "Donderdag",
+    "5": "Vrijdag",
+    "6": "Zaterdag",
+    "7": "Zondag"
+  }
+}

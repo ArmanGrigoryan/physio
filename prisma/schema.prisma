@@ -1,0 +1,174 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ---- Shell models (keep): users, contact messages, activity log. Add the domain models below and extend Role if needed. ----
+enum Role {
+  OWNER
+  STAFF
+}
+
+model User {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  name         String
+  passwordHash String
+  role         Role     @default(STAFF)
+  createdAt    DateTime @default(now())
+}
+
+model Message {
+  id        String   @id @default(cuid())
+  messageNo Int      @unique @default(autoincrement())
+  name      String
+  email     String
+  topic     String
+  body      String
+  handled   Boolean  @default(false)
+  locale    String   @default("en")
+  createdAt DateTime @default(now())
+}
+
+model ActivityLog {
+  id        String   @id @default(cuid())
+  actor     String
+  action    String
+  entity    String
+  entityId  String?
+  detail    String?
+  createdAt DateTime @default(now())
+}
+
+// ---- Domain: physiotherapy (a course of weekly sessions with one therapist, booked all-or-nothing against a doctor's prescription with a session quota) ----
+enum RxStatus {
+  PENDING
+  VERIFIED
+  REJECTED
+}
+
+enum SessionStatus {
+  CONFIRMED
+  COMPLETED
+  CANCELLED
+  NO_SHOW
+}
+
+model Treatment {
+  id       String               @id @default(cuid())
+  slug     String               @unique
+  nameEn   String
+  nameNl   String
+  nameFr   String
+  minutes  Int
+  cents    Int
+  active   Boolean              @default(true)
+  position Int                  @default(0)
+  skills   TherapistTreatment[]
+  sessions Session[]
+}
+
+model Therapist {
+  id         String               @id @default(cuid())
+  slug       String               @unique
+  name       String
+  active     Boolean              @default(true)
+  treatments TherapistTreatment[]
+  days       WorkDay[]
+  timeOff    TimeOff[]
+  sessions   Session[]
+}
+
+model TherapistTreatment {
+  id          String    @id @default(cuid())
+  therapistId String
+  therapist   Therapist @relation(fields: [therapistId], references: [id], onDelete: Cascade)
+  treatmentId String
+  treatment   Treatment @relation(fields: [treatmentId], references: [id], onDelete: Cascade)
+
+  @@unique([therapistId, treatmentId])
+}
+
+// weekday 1 = Monday ... 7 = Sunday; times are minutes from midnight, Brussels time.
+model WorkDay {
+  id          String    @id @default(cuid())
+  therapistId String
+  therapist   Therapist @relation(fields: [therapistId], references: [id], onDelete: Cascade)
+  weekday     Int
+  startMin    Int
+  endMin      Int
+  breakStart  Int?
+  breakEnd    Int?
+
+  @@unique([therapistId, weekday])
+}
+
+model TimeOff {
+  id          String    @id @default(cuid())
+  therapistId String
+  therapist   Therapist @relation(fields: [therapistId], references: [id], onDelete: Cascade)
+  startsAt    DateTime
+  endsAt      DateTime
+  reason      String?
+
+  @@index([therapistId, startsAt])
+}
+
+model Patient {
+  id            String         @id @default(cuid())
+  email         String         @unique
+  name          String
+  phone         String?
+  createdAt     DateTime       @default(now())
+  prescriptions Prescription[]
+  sessions      Session[]
+}
+
+// `used` counts sessions that are booked, done or missed (an early cancel gives the session back). validUntil is an ISO date (YYYY-MM-DD).
+model Prescription {
+  id            String    @id @default(cuid())
+  patientId     String
+  patient       Patient   @relation(fields: [patientId], references: [id], onDelete: Cascade)
+  code          String
+  totalSessions Int
+  used          Int       @default(0)
+  validUntil    String
+  status        RxStatus  @default(PENDING)
+  createdAt     DateTime  @default(now())
+  sessions      Session[]
+
+  @@unique([patientId, code])
+}
+
+model Session {
+  id             String        @id @default(cuid())
+  token          String        @unique
+  seriesId       String
+  seriesIndex    Int
+  therapistId    String
+  therapist      Therapist     @relation(fields: [therapistId], references: [id])
+  patientId      String
+  patient        Patient       @relation(fields: [patientId], references: [id])
+  prescriptionId String
+  prescription   Prescription  @relation(fields: [prescriptionId], references: [id])
+  treatmentId    String
+  treatment      Treatment     @relation(fields: [treatmentId], references: [id])
+  startsAt       DateTime
+  endsAt         DateTime
+  blockedUntil   DateTime
+  minutes        Int
+  cents          Int
+  status         SessionStatus @default(CONFIRMED)
+  createdAt      DateTime      @default(now())
+  cancelledAt    DateTime?
+
+  @@unique([seriesId, seriesIndex])
+  @@index([therapistId, startsAt])
+  @@index([patientId, status])
+  @@index([prescriptionId])
+  @@index([startsAt])
+}

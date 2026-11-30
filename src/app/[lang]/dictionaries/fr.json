@@ -1,0 +1,272 @@
+{
+  "skip": "Aller au contenu",
+  "nav": {
+    "language": "Langue",
+    "admin": "Connexion équipe",
+    "treatments": "Soins",
+    "team": "Kinés",
+    "book": "Réserver",
+    "contact": "Contact"
+  },
+  "footer": {
+    "privacy": "Notice de confidentialité (espace réservé)",
+    "demo": "Beweeg Kinésithérapie est une démo de portfolio. Le cabinet, les prix et les personnes sont fictifs."
+  },
+  "errors": {
+    "notFound": "Page introuvable",
+    "home": "Retour à l'accueil"
+  },
+  "login": {
+    "title": "Connexion équipe",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "submit": "Se connecter",
+    "invalid": "E-mail ou mot de passe incorrect.",
+    "demoHint": "Comptes démo : owner@physio.demo ou staff@physio.demo, mot de passe demo1234"
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "name": "Votre nom",
+    "email": "E-mail",
+    "topic": "Sujet",
+    "body": "Votre message",
+    "bodyHint": "Au moins 10 caractères.",
+    "hp": "Laissez ce champ vide",
+    "submit": "Envoyer le message",
+    "submitting": "Envoi…",
+    "privacy": "Nous gardons votre nom, e-mail et message uniquement pour vous répondre.",
+    "thanksTitle": "Merci !",
+    "thanks": "Votre message est bien reçu. Nous répondons sous deux jours ouvrables.",
+    "lead": "Questions sur un soin, votre prescription ou une série ? Écrivez-nous, nous répondons sous un jour."
+  },
+  "conterr": {
+    "INVALID": "Vérifiez le formulaire : un nom, un e-mail valide, un sujet et un message d'au moins 10 caractères.",
+    "SPAM": "Votre message ressemble à du spam et n'a pas été envoyé.",
+    "TOO_MANY": "Trop de messages de cet e-mail aujourd'hui.",
+    "generic": "Une erreur s'est produite. Veuillez réessayer."
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Tableau de bord",
+      "messages": "Messages",
+      "activity": "Activité",
+      "signOut": "Se déconnecter",
+      "appts": "Séances",
+      "rx": "Prescriptions",
+      "team": "Kinés",
+      "treatments": "Soins"
+    },
+    "forbidden": "Vous n'avez pas accès à cette page.",
+    "done": "Enregistré.",
+    "save": "Enregistrer",
+    "create": "Créer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "open": "Ouvrir",
+    "empty": "Rien ici pour le moment.",
+    "ms": {
+      "title": "Messages",
+      "markHandled": "Marquer traité",
+      "reopen": "Rouvrir"
+    },
+    "activity": {
+      "title": "Historique d'activité"
+    },
+    "errors": {
+      "INVALID": "Vérifiez la saisie.",
+      "NOT_FOUND": "Cet élément n'existe pas.",
+      "DUPLICATE": "Cela existe déjà.",
+      "SPAM": "Rejeté comme spam.",
+      "TOO_MANY": "Trop de demandes.",
+      "BAD_STATE": "Ce n'est pas possible dans l'état actuel.",
+      "FORBIDDEN": "Vous n'êtes pas autorisé à faire cela.",
+      "TOO_EARLY": "Une séance ne peut être terminée ou absente qu'après son début.",
+      "HAS_BOOKINGS": "Cela entre en conflit avec des séances confirmées. Déplacez-les ou annulez-les d'abord."
+    },
+    "dashboard": {
+      "title": "Tableau de bord",
+      "today": "Patients aujourd'hui",
+      "upcoming": "Séances à venir",
+      "pending": "Prescriptions à vérifier",
+      "month": "Recettes du mois"
+    },
+    "ap": {
+      "title": "Séances",
+      "day": "Jour",
+      "show": "Afficher",
+      "none": "Aucune séance ce jour-là.",
+      "complete": "Terminée",
+      "noShow": "Absent",
+      "cancel": "Annuler",
+      "with": "avec {therapist} · séance {i}"
+    },
+    "rx": {
+      "title": "Prescriptions",
+      "lead": "Les nouvelles prescriptions attendent un contrôle à la première visite. En rejeter une annule ses séances futures et rend le quota.",
+      "code": "Référence",
+      "patient": "Patient",
+      "sessions": "Séances utilisées",
+      "valid": "Valable jusqu'au",
+      "status": "Statut",
+      "verify": "Valider",
+      "reject": "Rejeter",
+      "none": "Pas encore de prescriptions.",
+      "cancelled": "Séances futures annulées : {n}.",
+      "PENDING": "À vérifier",
+      "VERIFIED": "Validée",
+      "REJECTED": "Rejetée"
+    },
+    "tm": {
+      "title": "Kinés",
+      "add": "Ajouter un kiné",
+      "name": "Nom",
+      "skills": "Soins que ce kiné pratique",
+      "saveSkills": "Enregistrer les soins",
+      "hide": "Masquer",
+      "show": "Afficher",
+      "hours": "Jours de travail",
+      "hint": "Utilisez l'heure sur 24 h, par ex. 09:00. Laissez le début vide pour un jour de congé. La pause est facultative.",
+      "start": "De",
+      "end": "À",
+      "breakFrom": "Pause de",
+      "breakTo": "Pause à",
+      "timeOff": "Congés",
+      "from": "De (date et heure)",
+      "to": "À (date et heure)",
+      "reason": "Motif (facultatif)",
+      "addOff": "Ajouter un congé",
+      "remove": "Supprimer"
+    },
+    "tt": {
+      "title": "Soins",
+      "nameEn": "Nom (anglais)",
+      "nameNl": "Nom (néerlandais)",
+      "nameFr": "Nom (français)",
+      "minutes": "Minutes (par 15)",
+      "price": "Prix par séance en euros",
+      "new": "Ajouter un soin",
+      "hide": "Masquer",
+      "show": "Afficher"
+    }
+  },
+  "meta": {
+    "homeTitle": "Beweeg Kinésithérapie à Gand – réservez toute votre série en ligne",
+    "homeDesc": "Cabinet de kinésithérapie démo : réservez une série de séances hebdomadaires chez le même kiné à la même heure, décomptées de votre prescription.",
+    "treatmentsTitle": "Soins et tarifs – Beweeg Kinésithérapie",
+    "treatmentsDesc": "Thérapie manuelle, rééducation sportive, dry needling et périnéologie avec durée et prix.",
+    "teamTitle": "Nos kinésithérapeutes – Beweeg Kinésithérapie",
+    "teamDesc": "Quel kiné fait quel soin, et quand ils travaillent.",
+    "bookTitle": "Réserver une série – Beweeg Kinésithérapie",
+    "bookDesc": "Choisissez un soin, un premier jour et le nombre de séances hebdomadaires ; choisissez une heure libre chaque semaine."
+  },
+  "demoBanner": "Site démo – cabinet fictif. Les réservations sont gratuites dans cette démo et aucun e-mail n'est envoyé.",
+  "privacy": {
+    "title": "Notice de confidentialité (espace réservé)",
+    "p1": "Ceci est un site démo. Remplacez ce texte par votre vraie notice avant la mise en ligne.",
+    "p2": "Une réservation conserve votre nom, e-mail, téléphone facultatif ainsi que la référence, le nombre de séances et la date de validité de votre prescription pour réserver et compter vos séances.",
+    "p3": "Aucune donnée médicale n'est conservée dans cette démo. Le cabinet vérifie votre prescription lors de la première visite."
+  },
+  "home": {
+    "kicker": "Gand · kinésithérapie",
+    "title": "Réservez toute la série en une fois.",
+    "lead": "Même kiné, même heure, chaque semaine. Nous vérifions chaque semaine avant de réserver et décomptons les séances de votre prescription, donc rien n'est réservé à moitié.",
+    "cta": "Réserver une série",
+    "treatmentsTitle": "Nos soins",
+    "courseTitle": "Comment fonctionne une série",
+    "course": "Choisissez une à six séances hebdomadaires. Une heure n'est proposée que si le même kiné est libre à cette heure chaque semaine. Si une semaine échoue, rien n'est réservé.",
+    "rulesTitle": "Votre prescription",
+    "rules": "Indiquez la référence, le nombre de séances et la date de validité de votre prescription. Les séances au-delà de ce nombre ou après cette date ne peuvent pas être réservées. Annuler à temps rend une séance."
+  },
+  "tr": {
+    "title": "Soins et tarifs",
+    "lead": "Les prix sont par séance.",
+    "duration": "Dure environ",
+    "price": "Prix",
+    "book": "Réserver une série"
+  },
+  "tm": {
+    "title": "Nos kinésithérapeutes",
+    "lead": "Chaque kiné pratique certains soins. Une série se fait toujours chez un seul kiné.",
+    "treats": "Pratique",
+    "hours": "Jours de travail"
+  },
+  "fmt": {
+    "min": "{n} min",
+    "h": "{h} h {m} min",
+    "hOnly": "{h} h"
+  },
+  "bk": {
+    "title": "Réserver une série",
+    "lead": "Réservez au moins deux heures à l'avance, jusqu'à 90 jours. Annulation gratuite jusqu'à 24 heures avant chaque séance.",
+    "treatment": "Soin",
+    "day": "Premier jour",
+    "sessions": "Séances hebdomadaires (1 à 6)",
+    "show": "Voir les heures valables chaque semaine",
+    "summary": "{n} × {time} · {price} chacune · {total} au total",
+    "times": "Heures libres le {day} et à la même heure les semaines suivantes",
+    "noSlots": "Aucune heure n'est libre chaque semaine pour cette série. Essayez moins de séances ou un autre premier jour.",
+    "pickOne": "Choisissez un soin et une à six séances.",
+    "rxTitle": "La prescription de votre médecin",
+    "rxCode": "Référence de la prescription",
+    "rxSessions": "Séances sur la prescription",
+    "rxValid": "Valable jusqu'au",
+    "details": "À propos de vous",
+    "name": "Votre nom",
+    "email": "E-mail (pour votre lien privé)",
+    "phone": "Téléphone (facultatif)",
+    "hp": "Laissez ce champ vide",
+    "submit": "Réserver la série",
+    "submitting": "Réservation…"
+  },
+  "bkerr": {
+    "INVALID": "Vérifiez les données de la prescription, votre nom, e-mail et téléphone.",
+    "SPAM": "Cela ressemble à du spam, donc rien n'a été envoyé.",
+    "SLOT_TAKEN": "Désolé, une de ces heures vient d'être prise. Rien n'a été réservé ; choisissez une autre heure.",
+    "CLOSED": "Le cabinet est fermé l'un de ces jours (jour férié). Choisissez un autre premier jour.",
+    "OUT_OF_WINDOW": "Toute la série doit tomber dans les 90 prochains jours.",
+    "TOO_MANY": "Vous auriez plus de douze séances à venir.",
+    "NOT_FOUND": "Ce soin n'est pas disponible.",
+    "RX_FULL": "Votre prescription n'a pas assez de séances restantes pour cette série.",
+    "RX_EXPIRED": "Votre prescription expire avant la dernière séance de cette série.",
+    "RX_MISMATCH": "Nous avons déjà cette référence avec d'autres données. Vérifiez le nombre de séances et la date.",
+    "RX_REJECTED": "Cette prescription n'a pas été acceptée par le cabinet. Appelez-nous.",
+    "generic": "Une erreur est survenue. Réessayez."
+  },
+  "bm": {
+    "title": "Votre séance",
+    "newNote": "Réservé ! Gardez cette page : le lien est privé et sert à annuler.",
+    "status": {
+      "CONFIRMED": "Confirmée",
+      "COMPLETED": "Terminée",
+      "CANCELLED": "Annulée",
+      "NO_SHOW": "Absent"
+    },
+    "when": "Quand",
+    "treatment": "Soin",
+    "therapist": "Kiné",
+    "duration": "Dure environ",
+    "price": "Prix",
+    "course": "Votre série",
+    "rx": "Prescription",
+    "rxLeft": "{used} séances sur {total} utilisées",
+    "cancel": "Annuler cette séance",
+    "cancelCourse": "Annuler toute la série (séances à au moins 24 heures)",
+    "cancelled": "Séance annulée.",
+    "cancelledCourse": "Séances annulées : {n}.",
+    "late": "L'annulation en ligne ferme 24 heures avant. Appelez le cabinet.",
+    "err": {
+      "LATE": "Trop tard pour annuler en ligne. Appelez le cabinet.",
+      "BAD_STATE": "Cette séance ne peut plus être annulée.",
+      "NOT_FOUND": "Ce lien n'est pas valide."
+    }
+  },
+  "day": {
+    "1": "Lundi",
+    "2": "Mardi",
+    "3": "Mercredi",
+    "4": "Jeudi",
+    "5": "Vendredi",
+    "6": "Samedi",
+    "7": "Dimanche"
+  }
+}
